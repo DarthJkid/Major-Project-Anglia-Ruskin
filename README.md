@@ -27,7 +27,7 @@ The table below is generated from the experiment history and refreshes whenever
 a new run is logged (see [Experiment tracking](#experiment-tracking)).
 
 <!-- EXPERIMENT_METRICS:START -->
-Averaged across **186** logged experiment(s) (last updated 2026-12-23):
+Averaged across **187** logged experiment(s) (last updated 2026-12-24):
 
 | Metric | All-time avg | Latest | Best |
 | --- | --- | --- | --- |
